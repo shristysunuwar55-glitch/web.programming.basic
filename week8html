@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+ <title>Coffee and Tea with Order Buttons</title>
+<style>
+.container {
+     display: flex;
+    gap: - 20px; 
+    font-family:Arial, sans-serif
+}
+
+• drink-card {
+    background-color:#f4efe6;
+border:2px solid 
+border-radious:10px;
+text-align:
+width: 220px;
+
+/*Card Padding:Keeps space between the border and all in*/
+padding:25px;
+}
+
+.drink-card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 60px;
+}
+
+.drink-card h3{
+    margin:15px 0;
+    color:#4a2c11;
+}
+/* Button Styling with padding */
+.order-btn {
+    background-color: #8b5a2b;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+/*button Padding: 150px top/bottom, 24px left/right*/
+padding: 10px 24px
+}
+
+.order-btn:hover{
+    background-color: #6b4423;
+}
+</style>
+</head>
+<body>
+    
+    <div class="container">
+
+        <!--coffe Cup Card-->
+        <div Class="drink-card">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/1280px-A_small_cup_of_coffee.JPG?utm_source=en.wiktionary.org&utm_campaign=index&utm_content=thumbnail"
+        <h3> Hot Coffee</h3>
+        <button Class="order-btn">order now</button>
+    </div>
+
+    <!--Tea Cup Card-->
+    <div Class="drink-card">
+        <img src="https://www.royalcupcoffee.com/sites/default/files/images/blog/AdobeStock_159183621update.jpg"
+        <h3>Milk Tea</h3>
+        <button class="Order-btn">Order now</button>
+    </div>
+    </div>
+
+
+    </head>
+</html>
